@@ -5,7 +5,7 @@
 // =========================================================================
 const DOWNLOAD_CONFIG = {
   windowsUrl: "https://github.com/Soungalo1075/PC_REMONTE/releases/download/v1.0/PC_Remote_Setup_v1.0.exe",
-  androidUrl: "", 
+  androidUrl: "https://github.com/Soungalo1075/PC_REMONTE/releases/download/v1.0/PC_Remote_v1.0.apk", 
 };
 
 (function initTheme() {
