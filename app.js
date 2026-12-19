@@ -1,7 +1,4 @@
-// =========================================================================
-// CONFIGURATION DES TELECHARGEMENTS — HORIZON S (PC Remote v1.0)
-// Remplacez simplement les deux liens ci-dessous par vos liens GitHub Releases
-// (ou chemins directs) une fois les fichiers mis en ligne.
+
 // =========================================================================
 const DOWNLOAD_CONFIG = {
   windowsUrl: "https://github.com/Soungalo1075/PC_REMONTE/releases/download/v1.0/PC_Remote_Setup_v1.0.exe",
