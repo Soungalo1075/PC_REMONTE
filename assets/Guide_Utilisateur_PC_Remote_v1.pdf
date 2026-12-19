@@ -1,0 +1,382 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 2197 >>
+stream
+0.055 0.067 0.086 rg 0.00 0.00 595.28 841.89 re f
+0.145 0.388 0.922 rg 44.00 745.89 118.00 22.00 re f
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 56.00 753.39 Tm (GUIDE UTILISATEUR) Tj ET
+BT /F2 42.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 44.00 636.89 Tm (PC Remote) Tj ET
+BT /F1 19.00 Tf 0.760 0.810 0.880 rg 1 0 0 1 44.00 599.89 Tm (Contrôlez votre PC Windows depuis) Tj ET
+BT /F1 19.00 Tf 0.760 0.810 0.880 rg 1 0 0 1 44.00 573.89 Tm (votre téléphone Android, en local.) Tj ET
+0.310 0.561 0.969 rg 44.00 541.89 90.00 4.00 re f
+0.082 0.098 0.129 rg 0.170 0.200 0.250 RG 0.75 w 44.00 424.89 507.28 60.00 re B
+0.310 0.561 0.969 rg 44.00 424.89 4.00 60.00 re f
+BT /F2 11.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 62.00 464.89 Tm (Installation Windows officielle) Tj ET
+BT /F1 9.20 Tf 0.640 0.690 0.760 rg 1 0 0 1 62.00 445.89 Tm (Installez PC Remote en quelques clics via PC_Remote_Setup_v1.0.exe \(Bureau + Menu Démarrer\).) Tj ET
+0.082 0.098 0.129 rg 0.170 0.200 0.250 RG 0.75 w 44.00 346.89 507.28 60.00 re B
+0.310 0.561 0.969 rg 44.00 346.89 4.00 60.00 re f
+BT /F2 11.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 62.00 386.89 Tm (Appairage instantané par QR code) Tj ET
+BT /F1 9.20 Tf 0.640 0.690 0.760 rg 1 0 0 1 62.00 367.89 Tm (Aucune adresse IP à taper : scannez l'écran du PC et vous êtes connecté.) Tj ET
+0.082 0.098 0.129 rg 0.170 0.200 0.250 RG 0.75 w 44.00 268.89 507.28 60.00 re B
+0.310 0.561 0.969 rg 44.00 268.89 4.00 60.00 re f
+BT /F2 11.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 62.00 308.89 Tm (100 % local et sécurisé) Tj ET
+BT /F1 9.20 Tf 0.640 0.690 0.760 rg 1 0 0 1 62.00 289.89 Tm (Aucun compte, aucun cloud : tout passe par votre Wi-Fi privé avec signature HMAC-SHA256.) Tj ET
+0.200 0.240 0.300 rg 44.00 96.00 507.28 1.00 re f
+BT /F2 7.80 Tf 0.310 0.561 0.969 rg 1 0 0 1 44.00 72.00 Tm (ORGANISATION) Tj ET
+BT /F2 12.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 44.00 56.00 Tm (HORIZON S) Tj ET
+BT /F2 7.80 Tf 0.310 0.561 0.969 rg 1 0 0 1 224.00 72.00 Tm (CRÉATEUR) Tj ET
+BT /F2 12.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 224.00 56.00 Tm (Soungalo Diarra) Tj ET
+BT /F2 7.80 Tf 0.310 0.561 0.969 rg 1 0 0 1 424.00 72.00 Tm (VERSION) Tj ET
+BT /F2 12.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 424.00 56.00 Tm (Version 1.0) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 7075 >>
+stream
+0.835 0.867 0.914 RG 0.6 w 44 805.89 m 551.28 805.89 l S
+BT /F2 8.00 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 812.89 Tm (PC Remote - Guide d'Utilisation) Tj ET
+BT /F2 8.00 Tf 0.145 0.388 0.922 rg 1 0 0 1 476.40 812.89 Tm (HORIZON S  |  v1.0) Tj ET
+0.835 0.867 0.914 RG 0.6 w 44 34 m 551.28 34 l S
+BT /F1 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 21.00 Tm (HORIZON S  ?  Soungalo Diarra  ?  Version 1.0  ?  Guide Utilisateur) Tj ET
+BT /F2 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 512.28 21.00 Tm (Page 2 / 5) Tj ET
+0.145 0.388 0.922 rg 44.00 755.89 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 761.39 Tm (1) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 760.39 Tm (Ce dont vous avez besoin) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 750.89 m 551.28 750.89 l S
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 728.59 Tm (PC Remote relie simplement votre téléphone Android et votre ordinateur Windows. Vous n'avez besoin ni de) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 715.09 Tm (compte, ni d'abonnement, ni d'Internet une fois l'installation terminée.) Tj ET
+0.145 0.388 0.922 rg 47.00 698.89 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 697.84 Tm (Ordinateur Windows :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 153.12 697.84 Tm ( Windows 10 ou Windows 11 \(64 bits\). Aucun droit administrateur requis pour) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 685.24 Tm (l'installation.) Tj ET
+0.145 0.388 0.922 rg 47.00 671.69 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 670.64 Tm (Téléphone Android :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 148.41 670.64 Tm ( Android 8.0 ou plus récent avec Google Play Services \(pour le scanner QR\).) Tj ET
+0.145 0.388 0.922 rg 47.00 657.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 656.04 Tm (Même réseau Wi-Fi :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 148.41 656.04 Tm ( Le PC et le téléphone doivent être connectés au même routeur Wi-Fi.) Tj ET
+0.145 0.388 0.922 rg 47.00 642.49 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 641.44 Tm (Heure automatique :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 148.41 641.44 Tm ( Laissez l'heure automatique activée sur Windows et Android \(indispensable pour la) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 628.84 Tm (sécurité\).) Tj ET
+0.145 0.388 0.922 rg 44.00 599.29 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 604.79 Tm (2) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 603.79 Tm (Installer PC Remote Server sur Windows) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 594.29 m 551.28 594.29 l S
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 571.99 Tm (L'installateur officiel PC_Remote_Setup_v1.0.exe installe le logiciel proprement comme n'importe quelle) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 558.49 Tm (application Windows moderne, crée vos raccourcis et permet une désinstallation propre.) Tj ET
+0.145 0.388 0.922 rg 47.00 542.29 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 541.24 Tm (Étape 1 :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 101.35 541.24 Tm ( Téléchargez et lancez PC_Remote_Setup_v1.0.exe.) Tj ET
+0.145 0.388 0.922 rg 47.00 527.69 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 526.64 Tm (Étape 2 \(SmartScreen\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 167.24 526.64 Tm ( Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 514.04 Tm (complémentaires » puis sur « Exécuter quand même ». C'est normal pour un logiciel indépendant non signé.) Tj ET
+0.145 0.388 0.922 rg 47.00 500.49 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 499.44 Tm (Étape 3 \(Assistant\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 157.83 499.44 Tm ( Suivez les étapes \(« Suivant » -> cochez « Créer un raccourci sur le Bureau » si souhaité) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 486.84 Tm (-> « Installer » -> « Terminer »\).) Tj ET
+0.145 0.388 0.922 rg 47.00 473.29 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 472.24 Tm (Étape 4 \(Pare-feu\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 153.12 472.24 Tm ( Au premier lancement, autorisez l'accès sur « Réseaux privés » lorsque Windows le) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 459.64 Tm (demande, ou cliquez sur le bouton bleu « Autoriser pare-feu » dans la fenêtre du logiciel.) Tj ET
+0.992 0.945 0.863 rg 44.00 394.09 507.28 60.00 re f
+0.851 0.467 0.024 rg 44.00 394.09 3.80 60.00 re f
+BT /F2 9.20 Tf 0.851 0.467 0.024 rg 1 0 0 1 57.00 440.09 Tm (Désinstallation propre & confidentialité) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 427.09 Tm (PC Remote apparaît dans Paramètres Windows > Applications > Applications installées : vous pouvez le) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 415.19 Tm (désinstaller en un clic. Chaque ordinateur génère sa propre clé secrète unique dans config.json lors de son) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 403.29 Tm (premier lancement.) Tj ET
+0.145 0.388 0.922 rg 44.00 362.09 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 367.59 Tm (3) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 366.59 Tm (Installer sur votre téléphone Android) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 357.09 m 551.28 357.09 l S
+0.145 0.388 0.922 rg 47.00 336.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 335.04 Tm (Étape 1 :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 101.35 335.04 Tm ( Téléchargez et ouvrez le fichier PC_Remote_v1.0.apk sur votre téléphone Android.) Tj ET
+0.145 0.388 0.922 rg 47.00 321.49 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 320.44 Tm (Étape 2 :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 101.35 320.44 Tm ( Si Android le demande, autorisez votre navigateur ou gestionnaire de fichiers à « Installer des) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 307.84 Tm (applis inconnues ».) Tj ET
+0.145 0.388 0.922 rg 47.00 294.29 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 293.24 Tm (Étape 3 :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 101.35 293.24 Tm ( Ouvrez PC Remote : l'application ne demande aucune permission de caméra ni de stockage.) Tj ET
+0.145 0.388 0.922 rg 44.00 263.69 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 269.19 Tm (4) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 268.19 Tm (Démarrer automatiquement avec Windows \(optionnel\)) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 258.69 m 551.28 258.69 l S
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 236.39 Tm (Dans l'onglet « Paramètres » de PC Remote Server sur votre PC, activez « Démarrer avec Windows » et « Lancer) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 222.89 Tm (réduit près de l'horloge » pour ne plus avoir à ouvrir le logiciel manuellement.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 6150 >>
+stream
+0.835 0.867 0.914 RG 0.6 w 44 805.89 m 551.28 805.89 l S
+BT /F2 8.00 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 812.89 Tm (PC Remote - Guide d'Utilisation) Tj ET
+BT /F2 8.00 Tf 0.145 0.388 0.922 rg 1 0 0 1 476.40 812.89 Tm (HORIZON S  |  v1.0) Tj ET
+0.835 0.867 0.914 RG 0.6 w 44 34 m 551.28 34 l S
+BT /F1 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 21.00 Tm (HORIZON S  ?  Soungalo Diarra  ?  Version 1.0  ?  Guide Utilisateur) Tj ET
+BT /F2 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 512.28 21.00 Tm (Page 3 / 5) Tj ET
+0.145 0.388 0.922 rg 44.00 755.89 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 761.39 Tm (5) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 760.39 Tm (Connecter le téléphone en 30 secondes \(QR code\)) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 750.89 m 551.28 750.89 l S
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 728.59 Tm (L'appairage se fait une seule fois par ordinateur. Vos réglages sont ensuite mémorisés sur votre téléphone.) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.60 w 44.00 678.39 507.28 42.00 re B
+0.145 0.388 0.922 rg 54.00 689.39 20.00 20.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 61.50 696.39 Tm (1) Tj ET
+BT /F2 9.80 Tf 0.090 0.114 0.149 rg 1 0 0 1 84.00 703.39 Tm (Ouvrez PC Remote Server) Tj ET
+BT /F1 8.60 Tf 0.357 0.400 0.471 rg 1 0 0 1 84.00 688.39 Tm (Depuis le raccourci Bureau ou Menu Démarrer, un grand QR code s'affiche dans « Connexion ».) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.60 w 44.00 628.39 507.28 42.00 re B
+0.145 0.388 0.922 rg 54.00 639.39 20.00 20.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 61.50 646.39 Tm (2) Tj ET
+BT /F2 9.80 Tf 0.090 0.114 0.149 rg 1 0 0 1 84.00 653.39 Tm (Appuyez sur « Scanner un QR code ») Tj ET
+BT /F1 8.60 Tf 0.357 0.400 0.471 rg 1 0 0 1 84.00 638.39 Tm (Sur Android \(écran d'accueil ou onglet « Réglages »\), appuyez sur le bouton bleu.) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.60 w 44.00 578.39 507.28 42.00 re B
+0.145 0.388 0.922 rg 54.00 589.39 20.00 20.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 61.50 596.39 Tm (3) Tj ET
+BT /F2 9.80 Tf 0.090 0.114 0.149 rg 1 0 0 1 84.00 603.39 Tm (Visez l'écran du PC) Tj ET
+BT /F1 8.60 Tf 0.357 0.400 0.471 rg 1 0 0 1 84.00 588.39 Tm (Le téléphone lit automatiquement le nom du PC, son adresse IP et sa clé secrète.) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.60 w 44.00 528.39 507.28 42.00 re B
+0.145 0.388 0.922 rg 54.00 539.39 20.00 20.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 61.50 546.39 Tm (4) Tj ET
+BT /F2 9.80 Tf 0.090 0.114 0.149 rg 1 0 0 1 84.00 553.39 Tm (C'est connecté !) Tj ET
+BT /F1 8.60 Tf 0.357 0.400 0.471 rg 1 0 0 1 84.00 538.39 Tm (La pastille passe au vert « En ligne ». Vous pouvez contrôler votre PC immédiatement.) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 506.39 Tm (Que signifient les couleurs de la pastille de statut ?) Tj ET
+0.086 0.639 0.290 rg 47.00 490.39 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 489.34 Tm (Vert \(En ligne\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 139.00 489.34 Tm ( Le PC est joignable et accepte vos commandes.) Tj ET
+0.851 0.467 0.024 rg 47.00 475.79 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 474.74 Tm (Ambre \(Test... / En pause\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 181.36 474.74 Tm ( Vérification en cours, ou serveur mis en pause sur le PC.) Tj ET
+0.863 0.149 0.149 rg 47.00 461.19 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 460.14 Tm (Rouge \(Hors ligne / Aucun PC\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 204.89 460.14 Tm ( Le PC est éteint, sur un autre Wi-Fi, ou le serveur est arrêté.) Tj ET
+0.145 0.388 0.922 rg 44.00 430.59 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 436.09 Tm (6) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 435.09 Tm (La zone de notification Windows \(petite flèche ^\)) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 425.59 m 551.28 425.59 l S
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 403.29 Tm (PC Remote Server reste actif discrètement en arrière-plan pour éviter toute fermeture accidentelle.) Tj ET
+0.145 0.388 0.922 rg 47.00 387.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 386.04 Tm (Réduire \(-\) ou Fermer \(X\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 186.06 386.04 Tm ( La fenêtre se cache dans la petite flèche ^ près de l'horloge Windows \(avec) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 373.44 Tm (Defender, Copilot, etc.\) sans jamais couper le serveur.) Tj ET
+0.145 0.388 0.922 rg 47.00 359.89 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 358.84 Tm (Rouvrir la fenêtre :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 153.12 358.84 Tm ( Cliquez sur l'icône PC Remote dans la petite flèche ^.) Tj ET
+0.145 0.388 0.922 rg 47.00 345.29 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 344.24 Tm (Menu clic droit :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 139.00 344.24 Tm ( Permet d'ouvrir la fenêtre, copier l'adresse IP:Port, mettre en pause ou cliquer sur «) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 331.64 Tm (Quitter définitivement ».) Tj ET
+0.145 0.388 0.922 rg 47.00 318.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 317.04 Tm (Anti-doublon :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 124.88 317.04 Tm ( Relancer le raccourci alors que le serveur tourne déjà ramène simplement la fenêtre existante) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 304.44 Tm (au premier plan.) Tj ET
+0.894 0.969 0.925 rg 44.00 250.89 507.28 48.00 re f
+0.086 0.639 0.290 rg 44.00 250.89 3.80 48.00 re f
+BT /F2 9.20 Tf 0.086 0.639 0.290 rg 1 0 0 1 57.00 284.89 Tm (À propos de la sécurité) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 271.89 Tm (Votre clé secrète de 32 caractères ne circule jamais en clair sur le Wi-Fi : chaque action est signée) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 259.99 Tm (\(HMAC-SHA256\). Après 5 essais incorrects, l'appareil est bloqué 60 secondes automatiquement.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 7017 >>
+stream
+0.835 0.867 0.914 RG 0.6 w 44 805.89 m 551.28 805.89 l S
+BT /F2 8.00 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 812.89 Tm (PC Remote - Guide d'Utilisation) Tj ET
+BT /F2 8.00 Tf 0.145 0.388 0.922 rg 1 0 0 1 476.40 812.89 Tm (HORIZON S  |  v1.0) Tj ET
+0.835 0.867 0.914 RG 0.6 w 44 34 m 551.28 34 l S
+BT /F1 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 21.00 Tm (HORIZON S  ?  Soungalo Diarra  ?  Version 1.0  ?  Guide Utilisateur) Tj ET
+BT /F2 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 512.28 21.00 Tm (Page 4 / 5) Tj ET
+0.145 0.388 0.922 rg 44.00 755.89 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 761.39 Tm (7) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 760.39 Tm (Découvrir les 4 onglets de l'application Android) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 750.89 m 551.28 750.89 l S
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 723.89 Tm (Onglet 1 - Contrôle) Tj ET
+0.145 0.388 0.922 rg 47.00 707.89 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 706.84 Tm (Actions système :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 139.00 706.84 Tm ( Verrouiller, Mettre en veille, Éteindre l'écran, Couper le Wi-Fi, Redémarrer ou Éteindre le) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 694.24 Tm (PC \(avec confirmation de sécurité pour éviter les erreurs\).) Tj ET
+0.145 0.388 0.922 rg 47.00 680.69 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 679.64 Tm (Audio & Multimédia :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 153.12 679.64 Tm ( Monter/baisser le volume, couper le son \(Muet\), piste précédente, Lecture/Pause, piste) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 667.04 Tm (suivante.) Tj ET
+0.145 0.388 0.922 rg 47.00 653.49 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 652.44 Tm (Minuteur d'arrêt :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 143.71 652.44 Tm ( Programmez l'extinction du PC dans 15, 30, 60 ou 120 minutes, ou annulez le minuteur en un) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 639.84 Tm (appui.) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 620.29 Tm (Onglet 2 - Apps \(Fenêtres ouvertes\)) Tj ET
+0.145 0.388 0.922 rg 47.00 604.29 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 603.24 Tm (Liste en direct :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 139.00 603.24 Tm ( Affiche toutes les applications actuellement ouvertes sur votre PC Windows \(y compris) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 590.64 Tm (Paramètres, Photos, Calculatrice et navigateurs\).) Tj ET
+0.145 0.388 0.922 rg 47.00 577.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 576.04 Tm (Recherche & fermeture :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 167.24 576.04 Tm ( Filtrez rapidement la liste et fermez n'importe quelle application en un seul appui.) Tj ET
+0.145 0.388 0.922 rg 47.00 562.49 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 561.44 Tm (Fermeture manuelle :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 153.12 561.44 Tm ( Si besoin, saisissez directement le nom d'un programme \(ex : chrome.exe\) pour le fermer.) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 541.89 Tm (Onglet 3 - Infos PC) Tj ET
+0.145 0.388 0.922 rg 47.00 525.89 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 524.84 Tm (Tableau de bord matériel :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 181.36 524.84 Tm ( Consultez le modèle du PC, Windows, le processeur \(CPU\), la mémoire vive \(RAM\), le) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 512.24 Tm (disque C:, la batterie et le temps de fonctionnement.) Tj ET
+0.145 0.388 0.922 rg 47.00 498.69 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 497.64 Tm (Historique navigateur :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 167.24 497.64 Tm ( Affichez les sites récents visités sur Chrome ou Edge \(avec filtre par navigateur\).) Tj ET
+0.145 0.388 0.922 rg 47.00 484.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 483.04 Tm (Webcam \(optionnelle\) :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 162.53 483.04 Tm ( La prise de photo/vidéo à distance est réservée au serveur Python optionnel avec) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 470.44 Tm (opencv-python ; la version Windows installable C# privilégie la rapidité et la légèreté.) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 450.89 Tm (Onglet 4 - Réglages) Tj ET
+0.145 0.388 0.922 rg 47.00 434.89 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 433.84 Tm (Multi-PC :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 106.06 433.84 Tm ( Ajoutez plusieurs ordinateurs \(PC Bureau, Portable, Salon...\) et basculez facilement de l'un à) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 421.24 Tm (l'autre.) Tj ET
+0.145 0.388 0.922 rg 47.00 407.69 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 406.64 Tm (Apparence :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 110.77 406.64 Tm ( Choisissez librement entre le thème Sombre, Clair ou Automatique \(Système\).) Tj ET
+0.145 0.388 0.922 rg 47.00 393.09 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 392.04 Tm (Modifier / Supprimer un PC :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 190.77 392.04 Tm ( Mettez à jour un profil, testez la connexion ou supprimez un ancien PC en un) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 379.44 Tm (geste.) Tj ET
+0.145 0.388 0.922 rg 44.00 349.89 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 355.39 Tm (8) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 354.39 Tm (Mettre à jour & bonnes pratiques) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 344.89 m 551.28 344.89 l S
+0.145 0.388 0.922 rg 47.00 323.89 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 322.84 Tm (Nouvelle version Windows :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 181.36 322.84 Tm ( Lancez simplement le nouvel installateur PC_Remote_Setup.exe : il met à jour) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 310.24 Tm (l'application proprement sans supprimer votre clé secrète.) Tj ET
+0.145 0.388 0.922 rg 47.00 296.69 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 295.64 Tm (Régénérer la clé :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 143.71 295.64 Tm ( Si vous changez de clé secrète sur le PC, pensez à rescanner le nouveau QR code avec votre) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 283.04 Tm (téléphone.) Tj ET
+0.145 0.388 0.922 rg 47.00 269.49 4.20 4.20 re f
+BT /F2 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 268.44 Tm (IP modifiée :) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 120.18 268.44 Tm ( Si votre box Wi-Fi change l'adresse IP du PC, rescannez simplement le QR code : le profil) Tj ET
+BT /F1 9.05 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 255.84 Tm (existant se met à jour automatiquement.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 6281 >>
+stream
+0.835 0.867 0.914 RG 0.6 w 44 805.89 m 551.28 805.89 l S
+BT /F2 8.00 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 812.89 Tm (PC Remote - Guide d'Utilisation) Tj ET
+BT /F2 8.00 Tf 0.145 0.388 0.922 rg 1 0 0 1 476.40 812.89 Tm (HORIZON S  |  v1.0) Tj ET
+0.835 0.867 0.914 RG 0.6 w 44 34 m 551.28 34 l S
+BT /F1 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 44.00 21.00 Tm (HORIZON S  ?  Soungalo Diarra  ?  Version 1.0  ?  Guide Utilisateur) Tj ET
+BT /F2 7.50 Tf 0.357 0.400 0.471 rg 1 0 0 1 512.28 21.00 Tm (Page 5 / 5) Tj ET
+0.145 0.388 0.922 rg 44.00 755.89 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 761.39 Tm (9) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 760.39 Tm (Résolution rapide des problèmes fréquents) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 750.89 m 551.28 750.89 l S
+0.055 0.067 0.086 rg 44.00 717.89 507.28 20.00 re f
+BT /F2 7.90 Tf 1.000 1.000 1.000 rg 1 0 0 1 50.00 724.89 Tm (Problème constaté) Tj ET
+BT /F2 7.90 Tf 1.000 1.000 1.000 rg 1 0 0 1 202.00 724.89 Tm (Cause probable) Tj ET
+BT /F2 7.90 Tf 1.000 1.000 1.000 rg 1 0 0 1 332.00 724.89 Tm (Solution simple) Tj ET
+1.000 1.000 1.000 rg 0.835 0.867 0.914 RG 0.40 w 44.00 693.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 701.39 Tm (Pastille rouge / Délai dépassé) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 701.39 Tm (Wi-Fi différent ou pare-feu) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 701.39 Tm (Même Wi-Fi + cliquez « Autoriser pare-feu » sur le PC.) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.40 w 44.00 669.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 677.39 Tm (Accès refusé \(401\) : horloge) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 677.39 Tm (Heure Windows décalée) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 677.39 Tm (Paramètres > Date et heure > Synchroniser maintenant.) Tj ET
+1.000 1.000 1.000 rg 0.835 0.867 0.914 RG 0.40 w 44.00 645.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 653.39 Tm (Accès refusé \(401\) : signature) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 653.39 Tm (Clé secrète différente) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 653.39 Tm (Rescannez le QR code affiché par PC Remote Server.) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.40 w 44.00 621.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 629.39 Tm (Trop d'essais \(429\)) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 629.39 Tm (5 refus en moins de 60 s) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 629.39 Tm (Patientez 60 s \(ou quittez/relancez le serveur PC\).) Tj ET
+1.000 1.000 1.000 rg 0.835 0.867 0.914 RG 0.40 w 44.00 597.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 605.39 Tm (Port 8080 indisponible) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 605.39 Tm (Autre app utilise ce port) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 605.39 Tm (Changez le port dans Paramètres \(ex : 8090\) puis rescannez.) Tj ET
+0.957 0.965 0.980 rg 0.835 0.867 0.914 RG 0.40 w 44.00 573.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 581.39 Tm (Fenêtre disparue du PC) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 581.39 Tm (Cachée près de l'horloge) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 581.39 Tm (Cliquez sur la flèche ^ en bas à droite de l'écran.) Tj ET
+1.000 1.000 1.000 rg 0.835 0.867 0.914 RG 0.40 w 44.00 549.89 507.28 24.00 re B
+BT /F2 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 50.00 557.39 Tm (Couper le Wi-Fi refusé) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 202.00 557.39 Tm (Droits administrateur) Tj ET
+BT /F1 7.90 Tf 0.090 0.114 0.149 rg 1 0 0 1 332.00 557.39 Tm (Clic droit sur l'icône > Exécuter en tant qu'administrateur.) Tj ET
+0.145 0.388 0.922 rg 44.00 517.89 22.00 18.00 re f
+BT /F2 9.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.20 523.39 Tm (10) Tj ET
+BT /F2 13.50 Tf 0.090 0.114 0.149 rg 1 0 0 1 74.00 522.39 Tm (Questions fréquentes \(FAQ\)) Tj ET
+0.835 0.867 0.914 RG 0.8 w 44 512.89 m 551.28 512.89 l S
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 485.89 Tm (Est-ce que mes données passent par Internet ou un serveur externe ?) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 468.59 Tm (Non. PC Remote fonctionne intégralement sur votre réseau Wi-Fi local. Aucune donnée \(commandes, historique,) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 455.09 Tm (infos PC\) n'est envoyée sur Internet.) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 432.89 Tm (Comment désinstaller proprement PC Remote sur Windows ?) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 415.59 Tm (Ouvrez Paramètres Windows > Applications > Applications installées, recherchez « PC Remote Server », puis) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 402.09 Tm (cliquez sur « Désinstaller ».) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 379.89 Tm (Le QR code ne s'ouvre pas sur mon téléphone ?) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 362.59 Tm (Vérifiez que Google Play Services est à jour sur Android. Vous pouvez aussi ajouter le PC manuellement dans «) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 349.09 Tm (Réglages > Ajouter ».) Tj ET
+BT /F2 10.50 Tf 0.145 0.388 0.922 rg 1 0 0 1 44.00 326.89 Tm (Comment quitter complètement le serveur sur le PC ?) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 309.59 Tm (Déroulez la petite flèche ^ près de l'horloge Windows, faites un clic droit sur l'icône PC Remote, puis) Tj ET
+BT /F1 9.30 Tf 0.090 0.114 0.149 rg 1 0 0 1 44.00 296.09 Tm (choisissez « Quitter définitivement » \(ou utilisez le bouton dans Paramètres\).) Tj ET
+0.902 0.937 1.000 rg 44.00 239.89 507.28 48.00 re f
+0.145 0.388 0.922 rg 44.00 239.89 3.80 48.00 re f
+BT /F2 9.20 Tf 0.145 0.388 0.922 rg 1 0 0 1 57.00 273.89 Tm (À propos de PC Remote) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 260.89 Tm (Version 1.0  ?  Développé par Soungalo Diarra  ?  Organisation : HORIZON S. Pour signaler un souci, ouvrez) Tj ET
+BT /F1 8.65 Tf 0.090 0.114 0.149 rg 1 0 0 1 57.00 248.99 Tm (l'onglet « Activité » sur le PC et utilisez le bouton « Copier les logs ».) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000000442 00000 n 
+0000002691 00000 n 
+0000002843 00000 n 
+0000009970 00000 n 
+0000010122 00000 n 
+0000016325 00000 n 
+0000016479 00000 n 
+0000023549 00000 n 
+0000023703 00000 n 
+0000030037 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+30191
+%%EOF
